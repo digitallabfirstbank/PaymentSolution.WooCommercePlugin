@@ -1,0 +1,28 @@
+{
+  "name": "woo-firstchekout",
+  "version": "1.0.0",
+  "description": "FirstChekout Payment Gatweway Plugin for WooCommerce",
+  "author": "First Bank Group",
+  "license": "GPL-2.0-or-later",
+  "scripts": {
+    "build": "wp-scripts build resources/js/frontend/block.js --output-path=assets/js",
+    "check-engines": "wp-scripts check-engines",
+    "check-licenses": "wp-scripts check-licenses",
+    "format": "wp-scripts format",
+    "lint:css": "wp-scripts lint-style",
+    "lint:js": "wp-scripts lint-js",
+    "lint:md:docs": "wp-scripts lint-md-docs",
+    "lint:pkg-json": "wp-scripts lint-pkg-json",
+    "packages-update": "wp-scripts packages-update",
+    "plugin-zip": "wp-scripts plugin-zip",
+    "start": "wp-scripts start resources/js/frontend/block.js --output-path=assets/js --watch"
+  },
+  "devDependencies": {
+    "@wordpress/scripts": "^26.13.0"
+  },
+  "dependencies": {
+    "@wordpress/element": "^5.19.0",
+    "react": "^18.2.0",
+    "react-select": "^5.7.5"
+  }
+}
